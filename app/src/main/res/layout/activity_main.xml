@@ -36,6 +36,36 @@
         android:maxLength="11"
         android:layout_marginBottom="12dp" />
 
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="12dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/ivSelectedImage"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:layout_marginEnd="12dp"
+            android:src="@android:drawable/sym_def_app_icon"
+            android:contentDescription="Selected profile" />
+
+        <Button
+            android:id="@+id/btnChoosePhoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose Photo"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnRemovePhoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Remove Photo" />
+
+    </LinearLayout>
+
 
     <Button
         android:id="@+id/btnSave"
@@ -43,6 +73,35 @@
         android:layout_height="wrap_content"
         android:text="Save Contact"
         android:layout_marginBottom="16dp" />
+
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/svSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:queryHint="Search by name or phone"
+        android:layout_marginBottom="8dp" />
+    <!-- duplicate SearchView and button removed; using the single SearchView above -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginBottom="8dp">
+
+        <Button
+            android:id="@+id/btnSortAsc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sort A-Z"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnSortDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sort Z-A" />
+
+    </LinearLayout>
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerViewContacts"

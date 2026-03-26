@@ -13,6 +13,36 @@
         android:inputType="textPersonName"
         android:layout_marginBottom="12dp" />
 
+    <ImageView
+        android:id="@+id/ivEditProfile"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="8dp"
+        android:src="@android:drawable/sym_def_app_icon"
+        android:contentDescription="Edit profile" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnEditChoosePhoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Choose Photo"
+            android:layout_marginEnd="8dp" />
+
+        <Button
+            android:id="@+id/btnEditRemovePhoto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Remove Photo" />
+
+    </LinearLayout>
+
     <EditText
         android:id="@+id/etEditPhone"
         android:layout_width="match_parent"
